@@ -1,0 +1,6 @@
+@M2MRelation_HostAddress = http://localhost:5024
+
+GET {{M2MRelation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,425 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web API Projects\\M2MRelation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\services\\base\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\services\\base\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\services\\base\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\services\\base\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\base\\icousrerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\base\\icousrerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\dtos\\studentwithcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\dtos\\studentwithcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\base\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\base\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\dtos\\coursewithstudentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\dtos\\coursewithstudentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\base\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\base\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\mainrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\mainrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\repository\\base\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\repository\\base\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\migrations\\20250812033816_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\migrations\\20250812033816_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|d:\\web api projects\\m2mrelation\\m2mrelation\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E26B64-F61E-4CC4-AB89-C50A0AC7C89D}|M2MRelation\\M2MRelation.csproj|solutionrelative:m2mrelation\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseRepo.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\CourseRepo.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\CourseRepo.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\CourseRepo.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\CourseRepo.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:24:43.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICousreRepo.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\ICousreRepo.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\Base\\ICousreRepo.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\ICousreRepo.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\Base\\ICousreRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:11:59.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\Base\\ICourseService.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Services\\Base\\ICourseService.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\Base\\ICourseService.cs",
+              "RelativeToolTip": "M2MRelation\\Services\\Base\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:49:30.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Services\\CourseService.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\CourseService.cs",
+              "RelativeToolTip": "M2MRelation\\Services\\CourseService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:51:14.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\Base\\IStudentService.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Services\\Base\\IStudentService.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\Base\\IStudentService.cs",
+              "RelativeToolTip": "M2MRelation\\Services\\Base\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:49:16.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Services\\StudentService.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Services\\StudentService.cs",
+              "RelativeToolTip": "M2MRelation\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:51:01.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Program.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Program.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Program.cs",
+              "RelativeToolTip": "M2MRelation\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:34:08.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "M2MRelation\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:32:51.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "M2MRelation\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wDwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:36:44.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\StudentRepo.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\StudentRepo.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\StudentRepo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA4wBkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:13:11.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentWithCoursesDto.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\StudentWithCoursesDto.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\DTOs\\StudentWithCoursesDto.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\StudentWithCoursesDto.cs",
+              "RelativeToolTip": "M2MRelation\\DTOs\\StudentWithCoursesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:18:22.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IStudentRepo.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\IStudentRepo.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\Base\\IStudentRepo.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\IStudentRepo.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\Base\\IStudentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:11:44.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseWithStudentsDto.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\CourseWithStudentsDto.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\DTOs\\CourseWithStudentsDto.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\CourseWithStudentsDto.cs",
+              "RelativeToolTip": "M2MRelation\\DTOs\\CourseWithStudentsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:19:28.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\UnitOfWork.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:46:34.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\Base\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\IUnitOfWork.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\Base\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:45:24.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250812033816_Init.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Migrations\\20250812033816_Init.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Migrations\\20250812033816_Init.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Migrations\\20250812033816_Init.cs",
+              "RelativeToolTip": "M2MRelation\\Migrations\\20250812033816_Init.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:38:17.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\appsettings.json",
+              "RelativeDocumentMoniker": "M2MRelation\\appsettings.json",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\appsettings.json",
+              "RelativeToolTip": "M2MRelation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T03:35:32.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "M2MRelation\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:32:16.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainRepoistory.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\MainRepoistory.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\MainRepoistory.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\MainRepoistory.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\MainRepoistory.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:31:09.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\IRepository.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Repository\\Base\\IRepository.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Repository\\Base\\IRepository.cs",
+              "RelativeToolTip": "M2MRelation\\Repository\\Base\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:30:00.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\CourseDto.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\DTOs\\CourseDto.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\CourseDto.cs",
+              "RelativeToolTip": "M2MRelation\\DTOs\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:29:16.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\StudentDto.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\DTOs\\StudentDto.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\DTOs\\StudentDto.cs",
+              "RelativeToolTip": "M2MRelation\\DTOs\\StudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:28:43.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Models\\Course.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Models\\Course.cs",
+              "RelativeToolTip": "M2MRelation\\Models\\Course.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwAcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:27:30.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "M2MRelation\\Models\\Student.cs",
+              "ToolTip": "D:\\Web API Projects\\M2MRelation\\M2MRelation\\Models\\Student.cs",
+              "RelativeToolTip": "M2MRelation\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:27:18.31Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
